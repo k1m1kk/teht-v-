@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <title>Oma sivu</title>
+
+    <style>
+        
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: white;
+        }
+        
+        .container {
+            display: flex;
+        }
+
+        
+        .left {
+            width: 25%;
+            background-color: #4a74b5;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+         
+        .right {
+            width: 75%;
+            background-color: #3f6db3;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        
+        .footer {
+            background-color: #355f9e;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+
+.profile-img {
+    width: 25%;      
+    height: auto;
+    margin-bottom: 20px;
+}
+
+
+    
+    <div class="container">
+
+        
+        <div class="left">
+            <p><img src="KRovanpera.jpg" alt="Profiilikuva" class="profile-img" width="25%"></p>
+
+</p>
+
+            <h3>Henkilötiedot</h3>
+            <p>
+                Nimi: Kimi Koivula<br>
+                Paikkakunta: Jyväskylä
+            </p>
+        </div>
+
+        
+        <div class="right">
+            <h2>Osaamisen tiivistelmä ja työkokemus</h2>
+            <p>
+                Olen iloinen ja reipas sekatyömies. En ehkä osaa kaikkea,
+                mutta enemmän haluan oppia uutta ja kokeilla uusia juttuja.
+                Olen erityisen näppärä käsistäni ja hiirikin pysyy hallussani.
+            </p>
+
+            <p>
+                Aikaisempaa työkokemusta ei ole paljon kertynyt, mutta olen
+                oppinut olemaan sekä tarkka että tehokas. Opin nopeasti uudet
+                asiat ja sopeudun hyvin uusiin työkavereihin.
+            </p>
+        </div>
+
+    </div>
+
+    
+    <div class="footer">
+        <p>Linkit someen</p>
+        <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+
+    </div>
+
+</body>
+</html>
+
+
